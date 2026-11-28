@@ -16122,8 +16122,14 @@
         "qty": 2,
         "reason": "Not sold",
         "unit_price": 3.3
+      },
+      {
+        "item": "(Scone) Cheddar & Chive",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 1.8
       }
     ],
-    "updated_at": "2026-11-28T21:55:15.947554Z"
+    "updated_at": "2026-11-28T21:55:21.920116Z"
   }
 }
