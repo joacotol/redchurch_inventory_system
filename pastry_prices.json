@@ -172,7 +172,7 @@
   {
     "name": "(Donut) Chocolate Hazelnut Berry",
     "price": 0.0,
-    "active": true
+    "active": false
   },
   {
     "name": "(Donut) Chocolate Toffee",
@@ -187,7 +187,7 @@
   {
     "name": "(Donut) Cinnamon Spice",
     "price": 0.0,
-    "active": true
+    "active": false
   },
   {
     "name": "(Donut) Cocoa Berry (V)",
@@ -198,6 +198,11 @@
     "name": "(Donut) Coconut Dip (V)",
     "price": 0.0,
     "active": false
+  },
+  {
+    "name": "(Donut) coffee cake cream",
+    "price": 0.0,
+    "active": true
   },
   {
     "name": "(Donut) Coffee Dip",
