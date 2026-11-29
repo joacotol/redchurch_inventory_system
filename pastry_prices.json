@@ -70,6 +70,11 @@
     "active": false
   },
   {
+    "name": "(Donut) Apple cider honey walnut",
+    "price": 0.0,
+    "active": true
+  },
+  {
     "name": "(Donut) Apple Fritter",
     "price": 0.0,
     "active": true
