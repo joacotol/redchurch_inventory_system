@@ -16358,12 +16358,6 @@
         "unit_price": 0.0
       },
       {
-        "item": "(Donut) coffee cake cream",
-        "qty": 1,
-        "reason": "Not sold",
-        "unit_price": 0.0
-      },
-      {
         "item": "(Donut) Apple Fritter",
         "qty": 2,
         "reason": "Not sold",
@@ -16412,6 +16406,6 @@
         "unit_price": 1.8
       }
     ],
-    "updated_at": "2026-12-02T21:42:13.362322Z"
+    "updated_at": "2026-12-02T22:24:22.990690Z"
   }
 }
