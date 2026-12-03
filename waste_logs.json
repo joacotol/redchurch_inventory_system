@@ -16407,5 +16407,71 @@
       }
     ],
     "updated_at": "2026-12-02T22:24:22.990690Z"
+  },
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "entries": [
+      {
+        "item": "(Donut) coffee cake cream",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Donut) Vanilla Bean",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Donut) Apple cider honey walnut",
+        "qty": 3,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Croissant) Almond Croissant",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 2.95
+      },
+      {
+        "item": "(Croissant) Caramel Apple",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 3.3
+      },
+      {
+        "item": "(Croissant) Hazelnut Pain Suisse",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 3.3
+      },
+      {
+        "item": "(Muffin) Gingerbread",
+        "qty": 3,
+        "reason": "Not sold",
+        "unit_price": 1.65
+      },
+      {
+        "item": "(Square) Caramel Sea Salt Brownie",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 2.0
+      },
+      {
+        "item": "(Danish) Caramelized Onion and Goat Cheese",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 2.75
+      },
+      {
+        "item": "(Danish) Spinach Artichoke",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 2.75
+      }
+    ],
+    "updated_at": "2026-12-03T22:30:47.487824Z"
   }
 }
