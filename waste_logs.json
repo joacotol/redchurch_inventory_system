@@ -16527,5 +16527,59 @@
       }
     ],
     "updated_at": "2026-12-04T22:21:06.022712Z"
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "entries": [
+      {
+        "item": "(Danish) Spinach Artichoke",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 2.75
+      },
+      {
+        "item": "(Croissant) Hazelnut Pain Suisse",
+        "qty": 3,
+        "reason": "Not sold",
+        "unit_price": 3.3
+      },
+      {
+        "item": "(Scone) Gingerbread",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 1.8
+      },
+      {
+        "item": "(Croissant) Almond Croissant",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 2.95
+      },
+      {
+        "item": "(Donut) Vanilla Bean",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Donut) Cinnamom Bun Fritter",
+        "qty": 3,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Donut) Almond Chai",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Donut) Apple Fritter",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      }
+    ],
+    "updated_at": "2026-12-05T21:32:43.322663Z"
   }
 }
