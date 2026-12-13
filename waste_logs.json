@@ -16959,5 +16959,53 @@
       }
     ],
     "updated_at": "2026-12-12T20:06:08.826798Z"
+  },
+  "2026-12-13": {
+    "date": "2026-12-13",
+    "entries": [
+      {
+        "item": "(Danish) Caramelized Onion and Goat Cheese",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 2.75
+      },
+      {
+        "item": "(Danish) Spinach Artichoke",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 2.75
+      },
+      {
+        "item": "(Scone) Gingerbread",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 1.8
+      },
+      {
+        "item": "(Scone) Cheddar & Chive",
+        "qty": 3,
+        "reason": "Not sold",
+        "unit_price": 1.8
+      },
+      {
+        "item": "(Croissant) Caramel Apple",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 3.3
+      },
+      {
+        "item": "(Croissant) Hazelnut Pain Suisse",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 3.3
+      },
+      {
+        "item": "(Donut) Vanilla Bean",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      }
+    ],
+    "updated_at": "2026-12-13T21:35:15.583316Z"
   }
 }
