@@ -85,6 +85,11 @@
     "active": true
   },
   {
+    "name": "(Donut) Baileys and coffee",
+    "price": 0.0,
+    "active": true
+  },
+  {
     "name": "(Donut) Banana Dream Bar",
     "price": 0.0,
     "active": false
@@ -185,16 +190,6 @@
     "active": false
   },
   {
-    "name": "(Donut) Chocolate Toffee",
-    "price": 0.0,
-    "active": false
-  },
-  {
-    "name": "(Donut) Cinnamom Bun Fritter",
-    "price": 0.0,
-    "active": true
-  },
-  {
     "name": "(Donut) Cinnamon Spice",
     "price": 0.0,
     "active": false
@@ -206,16 +201,6 @@
   },
   {
     "name": "(Donut) Coconut Dip (V)",
-    "price": 0.0,
-    "active": false
-  },
-  {
-    "name": "(Donut) coffee cake cream",
-    "price": 0.0,
-    "active": true
-  },
-  {
-    "name": "(Donut) Coffee Dip",
     "price": 0.0,
     "active": false
   },
@@ -260,6 +245,11 @@
     "active": false
   },
   {
+    "name": "(Donut) Eggnog Brûlée",
+    "price": 0.0,
+    "active": true
+  },
+  {
     "name": "(Donut) Frosted Cranberry",
     "price": 0.0,
     "active": false
@@ -273,6 +263,11 @@
     "name": "(Donut) Ginger Coconut",
     "price": 0.0,
     "active": false
+  },
+  {
+    "name": "(Donut) Gingerbread Fritter",
+    "price": 0.0,
+    "active": true
   },
   {
     "name": "(Donut) Grapefruit Sunshine (V)",
@@ -418,6 +413,11 @@
     "name": "(Donut) Sour Cream Dip",
     "price": 0.0,
     "active": false
+  },
+  {
+    "name": "(Donut) Speculaas Apple Cake",
+    "price": 0.0,
+    "active": true
   },
   {
     "name": "(Donut) Spiced Pear Fill (V)",
