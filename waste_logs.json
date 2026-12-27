@@ -17553,5 +17553,77 @@
       }
     ],
     "updated_at": "2026-12-23T22:28:14.319585Z"
+  },
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "entries": [
+      {
+        "item": "(Croissant) Caramel Apple",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 3.3
+      },
+      {
+        "item": "(Croissant) Almond Croissant",
+        "qty": 4,
+        "reason": "Not sold",
+        "unit_price": 2.95
+      },
+      {
+        "item": "(Danish) Caramelized Onion and Goat Cheese",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 2.75
+      },
+      {
+        "item": "(Croissant) Hazelnut Pain Suisse",
+        "qty": 3,
+        "reason": "Not sold",
+        "unit_price": 3.3
+      },
+      {
+        "item": "(Scone) Gingerbread",
+        "qty": 4,
+        "reason": "Not sold",
+        "unit_price": 1.8
+      },
+      {
+        "item": "(Scone) Cheddar & Chive",
+        "qty": 3,
+        "reason": "Not sold",
+        "unit_price": 1.8
+      },
+      {
+        "item": "(Donut) Speculaas Apple Cake",
+        "qty": 1,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Donut) Apple Fritter",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Donut) Gingerbread Fritter",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Donut) Baileys and coffee",
+        "qty": 2,
+        "reason": "Not sold",
+        "unit_price": 0.0
+      },
+      {
+        "item": "(Croissant) Plain Butter",
+        "qty": 6,
+        "reason": "Not sold",
+        "unit_price": 1.45
+      }
+    ],
+    "updated_at": "2026-12-27T21:10:52.283508Z"
   }
 }
